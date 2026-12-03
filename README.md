@@ -27,6 +27,8 @@ Each skill's name is written to read naturally in that sentence, so use the name
 | [codespace-provisioning](skills/codespace-provisioning/SKILL.md) | Work needs a real Linux box with network for hours: create, start, resize, stop, and what survives. |
 | [remotion-arabic-video](skills/remotion-arabic-video/SKILL.md) | Making an Arabic video with the Remotion-MCP renderer: timeline, voice, render, frame checks. |
 
+Public skills by other people, checked and judged, live in [REGISTRY.md](REGISTRY.md): the collections worth keeping, how to install one, and how to pick one for a task.
+
 ## How to use one
 
 1. Read the whole `SKILL.md` before the first command. The gotchas are at the end for a reason: they are what broke last time.
