@@ -1,41 +1,29 @@
 # Instinct skills
 
-Skills this assistant reads before a task, and follows. One directory per skill, one `SKILL.md` inside.
+A registry of Agent Skills that other people publish on GitHub, checked and judged, so a task can borrow the best available playbook instead of improvising one.
 
-Written from real work on this account (Nov 12 - Dec 3, 2026), not from generic advice. Where a step was never actually completed, the skill says so instead of sounding confident.
+Everything lives in [REGISTRY.md](REGISTRY.md): the collections worth keeping, how a single skill is fetched and used, how to pick one for a task, what makes a skill worth following, and the ones that were checked and dropped.
 
 ## The rule
 
-**Say the skill's name out loud, together with the task, every time a skill is used.**
+**Say the skill's name out loud, together with the task, every time a skill is used, and say where it came from.**
 
-> I'm using the Arabic UI localization skill on this.
+> I'm using the frontend-design skill from anthropics/skills on this.
 
-Say it when the skill starts, in the same message as the first real update. One line, plain language. The user should never have to guess which playbook is running.
-
-Each skill's name is written to read naturally in that sentence, so use the name as it appears in the skill's `name:` field, not the directory name.
-
-## Index
-
-| Skill | Use it when |
-| --- | --- |
-| [windows-rust-cross-build](skills/windows-rust-cross-build/SKILL.md) | A Windows-only Rust app has to be built from a Linux box and the result has to be a real `.exe`. |
-| [headless-gui-proof](skills/headless-gui-proof/SKILL.md) | A GUI app has to be shown working and there is no screen: virtual display, synthetic clicks, screenshots. |
-| [wine-windows-apps](skills/wine-windows-apps/SKILL.md) | A Windows `.exe` has to run on Linux so it can be seen and clicked, not just built. |
-| [github-gh-cli](skills/github-gh-cli/SKILL.md) | Any GitHub work on the user's account: repos, forks, branches, PRs, releases, artifacts, Codespaces. |
-| [arabic-ui-localization](skills/arabic-ui-localization/SKILL.md) | An app needs Arabic: locale file, the language picker, RTL drawing, and proof the translation loads. |
-| [apk-repack-sign](skills/apk-repack-sign/SKILL.md) | An Android APK needs a translation or a small change: decode, edit, rebuild, sign, install. |
-| [codespace-provisioning](skills/codespace-provisioning/SKILL.md) | Work needs a real Linux box with network for hours: create, start, resize, stop, and what survives. |
-| [remotion-arabic-video](skills/remotion-arabic-video/SKILL.md) | Making an Arabic video with the Remotion-MCP renderer: timeline, voice, render, frame checks. |
-
-Public skills by other people, checked and judged, live in [REGISTRY.md](REGISTRY.md): the collections worth keeping, how to install one, and how to pick one for a task.
+Say it when the skill starts, in the same message as the first real update. One line, plain language. Nobody should have to guess which playbook is running.
 
 ## How to use one
 
-1. Read the whole `SKILL.md` before the first command. The gotchas are at the end for a reason: they are what broke last time.
-2. Say the name and the task out loud.
-3. Follow the steps. When the live box disagrees with the skill, the box wins: do what works, then fix the skill.
-4. Finish against that skill's "Done looks like". If you cannot reach it, say which step failed and paste the error.
+1. Open [REGISTRY.md](REGISTRY.md) and find the collection that covers the task.
+2. Read that skill's `SKILL.md` in full before the first command. The gotchas are at the end for a reason: they are what broke for someone else.
+3. Say the name and the source out loud.
+4. Follow it, but the live box wins over the text. When they disagree, do what works, then note the divergence in the report.
+5. Finish against the skill's own definition of done. If you cannot reach it, say which step failed and paste the error.
 
-## Adding a skill
+## Adding an entry
 
-Add it when the same kind of work happens twice, or when something broke in a way that cost real time. Keep it short, keep the commands real, and put the failure in "Gotchas" with what it looked like. A skill that says "be careful" is worthless; a skill that says "this died with SIGTERM and here is why" is worth keeping.
+Open the repo, read one skill end to end, check stars, last push and license, then add one line to the registry with the date you looked. A number in a pitch is not evidence; a command that runs is.
+
+## History
+
+Earlier commits of this repo hold eight playbooks written from this account's own work (Windows Rust cross-builds, headless GUI proof, Wine, the GitHub CLI, Arabic UI localization, APK repack, Codespaces, Remotion). They were removed from the tree on Dec 3, 2026 and are still readable in the log.

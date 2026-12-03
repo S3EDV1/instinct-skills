@@ -1,8 +1,8 @@
 # Public skills registry
 
-The skills in `skills/` are this account's own: what broke here, with the numbers from these boxes. This file is the other half: skills other people publish, checked on Dec 3, 2026, so a task can borrow a better playbook than we have.
+Skills other people publish, checked on Dec 3, 2026, so a task can borrow a better playbook than we have. Where an entry says "our own notes", it means the account's own playbooks that used to live in this repo and are still readable in the git history before commit b5f57d9.
 
-Rule for using one: say its name and where it came from, the same way as our own.
+Rule for using one: say its name and where it came from, out loud, before the first command.
 
 > I'm using the frontend-design skill from anthropics/skills on this.
 
@@ -31,11 +31,11 @@ Stars and last push read from the GitHub API on Dec 3, 2026.
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) 121k, Apache-2.0, active today | Design vocabulary: `polish`, `bolder`, `critique`, `audit`, 62 deterministic slop rules, PRODUCT.md and DESIGN.md context files, `npx impeccable install` | Strongest on interfaces that already exist: point it at a page and iterate. The critique output ranks findings P0 to P3. |
 | [openai/skills](https://github.com/openai/skills) 29k, Oct 28 | Codex catalog. `.curated/` has playwright, playwright-interactive, gh-fix-ci, gh-address-comments, a figma set, security-best-practices, security-threat-model, pdf, speech, transcribe, notion, linear, sentry, cloudflare/netlify/vercel deploy, winui-app | Small, clean, each one a real procedure with prerequisites. Good source for CI and browser work. |
 | [google/skills](https://github.com/google/skills) 25k, Apache-2.0, active today | Agent Skills for Google products: ads, analytics, cloud, developers, identity, platform-devices | Use when the task touches a Google API rather than guessing at it. |
-| [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) 16k, Apache-2.0, Nov 30 | The Playwright CLI, with `skills/playwright-cli/SKILL.md` beside it | The one to read when a task needs real browser clicks and screenshots (see our headless-gui-proof skill for the desktop case). |
-| [remotion-dev/skills](https://github.com/remotion-dev/skills) 8.6k, Dec 2 | Official Remotion skills: best-practices, create, markup, studio, render | Pairs with our remotion-arabic-video skill: theirs knows Remotion, ours knows this account's renderer and Arabic rules. |
+| [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) 16k, Apache-2.0, Nov 30 | The Playwright CLI, with `skills/playwright-cli/SKILL.md` beside it | The one to read when a task needs real browser clicks and screenshots (the account's own notes in history cover the desktop case). |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) 8.6k, Dec 2 | Official Remotion skills: best-practices, create, markup, studio, render | Pairs with the account's own Remotion notes in the history: theirs knows Remotion, those know this account's renderer and Arabic rules. |
 | [leonardomso/rust-skills](https://github.com/leonardomso/rust-skills) 789, MIT, Nov 26 | 268 Rust rules in 26 categories, current for Rust 1.100 / 2024 edition | Directly useful for the rustyfiles work. `npx skills add leonardomso/rust-skills`, Node >= 22.20. |
-| [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) 8.8k, Apache-2.0, Oct 12 | Decompile and inspect Android apps, packaged as a plugin with a decompile command and a skill | Only inside the boundary in our apk-repack-sign skill: his own phone, offline single-player, never paid, licensed, online or multiplayer. |
-| [halimabobaker/arabic-rtl-skill](https://github.com/halimabobaker/arabic-rtl-skill) 4, MIT, Nov 7 | One SKILL.md plus six references: web, flutter, native, numbers-dates, copy, search | Tiny and new, and the best Arabic/RTL writing I found: logical `start`/`end` only, an explicit mirror / do-not-mirror list, letter-spacing 0, six plural forms, 3-decimal currencies, Arabic-Indic digit input normalized to ASCII before validation. Use it with our arabic-ui-localization skill, which knows the rustyfiles internals it cannot. |
+| [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) 8.8k, Apache-2.0, Oct 12 | Decompile and inspect Android apps, packaged as a plugin with a decompile command and a skill | Only inside the boundary set in the account's own APK notes in the history: his own phone, offline single-player, never paid, licensed, online or multiplayer. |
+| [halimabobaker/arabic-rtl-skill](https://github.com/halimabobaker/arabic-rtl-skill) 4, MIT, Nov 7 | One SKILL.md plus six references: web, flutter, native, numbers-dates, copy, search | Tiny and new, and the best Arabic/RTL writing I found: logical `start`/`end` only, an explicit mirror / do-not-mirror list, letter-spacing 0, six plural forms, 3-decimal currencies, Arabic-Indic digit input normalized to ASCII before validation. Use it with the account's own localization notes in the history, which know the rustyfiles internals it cannot. |
 | [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) 38k, Nov 29 | An index of 1500+ skills, claims hand-picked rather than generated | A place to search when nothing above fits. Verify the underlying repo before using anything from it. |
 | [skills.sh](https://skills.sh) | The directory and install leaderboard behind the `npx skills` CLI | The only aggregator site I would use, because it is wired to the CLI. |
 
@@ -48,7 +48,7 @@ Stars and last push read from the GitHub API on Dec 3, 2026.
 
 ## Selection process
 
-1. **Ours first** when the task is something this account has already done. The eight skills here hold facts no public skill has: his Codespace limits, the rustyfiles i18n internals, the disk numbers, the exact failure signatures.
+1. **The account's own notes first** when the task is something this account has already done. The playbooks in the history hold facts no public skill has: his Codespace limits, the rustyfiles i18n internals, the disk numbers, the exact failure signatures.
 2. **Then the domain collection** above. If nothing fits, search an index (VoltAgent, skills.sh) and open the candidate.
 3. **What makes a skill worth following:**
    - It says when not to use it.
